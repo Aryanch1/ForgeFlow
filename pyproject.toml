@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forgeflow"
+version = "1.0.0"
+description = "Durable background tasks and workflows for Python agents with retries DAGs schedules and a live dashboard"
+authors = [{ name = "Aryanmouli Cherupalli" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+forgeflow = "forgeflow.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["forgeflow*"]
